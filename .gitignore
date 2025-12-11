@@ -1,0 +1,30 @@
+# Environments
+venv/
+.env
+*.env
+
+# Tooling/metadata
+.ultralytics/
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large artifacts
+*.pt
+*.onnx
+*.bin
+model/
+
+# Datasets & videos (keep locally)
+datasets/
+P2_DATA_TEST/
+P2_DATA_TRAIN/
+video/
+video_result/
+
+# Generated outputs
+runs/
+output_frames/
+frame_data.csv
